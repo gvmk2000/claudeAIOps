@@ -1,0 +1,25 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Setup AIOps",
+            "type": "shell",
+            "command": "python",
+            "args": [
+                "main.py",
+                "--setup"
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Run Dashboard",
+            "type": "shell",
+            "command": "streamlit",
+            "args": [
+                "run",
+                "dashboard.py"
+            ],
+            "group": "build"
+        }
+    ]
+}
